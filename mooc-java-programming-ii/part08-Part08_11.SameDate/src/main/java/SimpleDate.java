@@ -51,4 +51,23 @@ public class SimpleDate {
         return this.year - other.year - yearRemoved;
     }
 
+    public boolean equals(Object object) {
+        if (this == object) {
+            return true;
+        }
+
+        if (!(object instanceof SimpleDate)) {
+            return false;
+        }
+
+        SimpleDate date = (SimpleDate) object;
+
+        if (this.day == date.day
+                && this.month == date.month
+                && this.year == date.year) {
+            return true;
+        }
+        return false;
+    }
+
 }
